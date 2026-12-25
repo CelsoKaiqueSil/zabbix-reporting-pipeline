@@ -1,6 +1,4 @@
-# Exemplo de saida
+# Exemplo de saída
 
-[`zabbix_report.xlsx`](zabbix_report.xlsx) foi gerado pela CLI deste repositorio, apenas com a entrada
-sintetica versionada. Nao e exportacao corporativa. Baixe o arquivo pelo botao
-Raw/Download do GitHub para conferir no Excel. A reproducao pelo README e a fonte
-da verdade; timestamps e metadados ZIP podem mudar entre execucoes.
+[`zabbix_report.xlsx`](zabbix_report.xlsx) foi gerado pelo comando deste repositório, com dados fictícios. Para conferir no Excel, abra o
+arquivo no GitHub e clique em **Download raw file**.

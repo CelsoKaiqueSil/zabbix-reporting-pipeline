@@ -1,8 +1,12 @@
-# Changelog
+# Histórico de mudanças
 
-## Portfolio quality - 2026-10-23
+## Textos e imagem - 2026-12-25
 
-- Rejeicoes contadas e detalhadas; numeros infinitos e datas invalidas nao entram nos KPIs.
-- Agregacoes separadas por item e unidade; unidade ausente nao e presumida.
-- Entrada vazia gera workbook valido, controle e cabecalhos.
-- Previa sintetica, CI em matriz, testes e validacao das exportacoes.
+- Textos revisados e imagem de exemplo refeita.
+
+## Qualidade - 2026-10-23
+
+- Rejeições contadas e detalhadas: números infinitos e datas inválidas não entram nos indicadores.
+- Agregações separadas por item e unidade. Unidade ausente não é presumida.
+- Entrada vazia gera planilha válida, controle e cabeçalhos.
+- Imagem de exemplo, CI em matriz, testes e validação das exportações.
